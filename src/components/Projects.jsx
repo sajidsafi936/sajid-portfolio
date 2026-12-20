@@ -6,6 +6,8 @@ const projects = [
     num: '01',
     name: 'Samjho',
     desc: 'Samjho is an AI-powered document explanation platform that simplifies complex documents such as bills, official notices, letters, and forms into easy-to-understand summaries. It supports English, Urdu, and Pashto, helping users understand important information, deadlines, warnings, and the next steps they need to take.',
+    tags: ['Reactjs, Nodejs, Expressjs, Ai api'],
+    link: 'https://samjho-omega.vercel.app',
   },
   {
     num: '02',
