@@ -4,13 +4,18 @@ import './Projects.css';
 const projects = [
   {
     num: '01',
+    name: 'Samjho',
+    desc: 'Samjho is an AI-powered document explanation platform that simplifies complex documents such as bills, official notices, letters, and forms into easy-to-understand summaries. It supports English, Urdu, and Pashto, helping users understand important information, deadlines, warnings, and the next steps they need to take.',
+  },
+  {
+    num: '02',
     name: 'Task Manager App',
     desc: 'A full-stack task management application with user authentication, real-time updates, and a clean responsive interface.',
     tags: ['React', 'Node.js', 'MongoDB', 'Express'],
     link: 'https://task-manager-delta-liard-37.vercel.app',
   },
   {
-    num: '02',
+    num: '03',
     name: 'Café Website',
     desc: 'A modern café website built with a responsive layout, engaging visuals, and a user-friendly interface.nsive interface.',
     tags: ['HTML5', 'CSS3', 'Javascript'],
