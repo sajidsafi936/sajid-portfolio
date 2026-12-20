@@ -77,7 +77,7 @@ export default function Contact() {
             <input
               type="text"
               className="form-input"
-              placeholder="John Doe"
+              placeholder="Sajid ullah..."
               value={name}
               onChange={(e) => setName(e.target.value)}
             />
@@ -87,7 +87,7 @@ export default function Contact() {
             <input
               type="email"
               className="form-input"
-              placeholder="john@example.com"
+              placeholder="sajid@example.com"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
             />
